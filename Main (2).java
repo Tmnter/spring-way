@@ -19,6 +19,6 @@ List<Order> orders = List.of(
     new Order(19, 1235),
     new Order(22, 1231)
     );
-    nethod(orders, 4756);
+    method(orders, 4756);
 }
 }
